@@ -23,6 +23,7 @@ Lottie is a mobile library for Android and iOS that parses [Adobe After Effects]
 ### Resources
 * [What is Lottie]() by @lottiefiles
 * [Lottie Docs](https://airbnb.io/lottie/#/) by @airbnb
+* [Native Animation Lotties](https://nativeanimation.com/lotties) - 49 free, MIT-licensed Lottie icons with named app states (loading, success, error) for React Native, Expo and the web
 
 ### Creation Tools
 
