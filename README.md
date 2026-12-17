@@ -39,6 +39,7 @@ Lottie is a mobile library for Android and iOS that parses [Adobe After Effects]
 #### Apps
 * Keyshape for Mac [View](https://www.keyshapeapp.com/)
 * [Animator](https://www.haikuforteams.com/animator/) by @haikuforteams
+* [NENE Vector Animation](https://nene.video/vector-animation) - Free browser 60fps SVG and geometric motion graphics studio exporting MP4 and transparent alpha WebM.
 
 
 ## Libraries
