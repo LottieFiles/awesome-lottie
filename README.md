@@ -39,6 +39,7 @@ Lottie is a mobile library for Android and iOS that parses [Adobe After Effects]
 #### Apps
 * Keyshape for Mac [View](https://www.keyshapeapp.com/)
 * [Animator](https://www.haikuforteams.com/animator/) by @haikuforteams
+* [IconKing](https://www.iconking.net/ai/lottie-animation-generator) - Generate editable Lottie animations from text prompts
 
 
 ## Libraries
